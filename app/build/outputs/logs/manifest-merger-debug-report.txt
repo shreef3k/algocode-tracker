@@ -1,0 +1,362 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:1:1-19:12
+INJECTED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:1:1-19:12
+INJECTED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:1:1-19:12
+INJECTED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:1:1-19:12
+MERGED from [androidx.navigation:navigation-common:2.8.5] /Users/lesha/.gradle/caches/8.9/transforms/1cccbf6045c04363932a81baab8743fe/transformed/navigation-common-2.8.5/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.8.5] /Users/lesha/.gradle/caches/8.9/transforms/b3082434a061846650108bae4e72c6c6/transformed/navigation-runtime-2.8.5/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.5] /Users/lesha/.gradle/caches/8.9/transforms/657262491fcf67fb5691ded69c978916/transformed/navigation-common-ktx-2.8.5/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.5] /Users/lesha/.gradle/caches/8.9/transforms/ac2f73a3d70f57351223f41ee5d9d908/transformed/navigation-runtime-ktx-2.8.5/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.8.5] /Users/lesha/.gradle/caches/8.9/transforms/23c21f7a8470d45a339e15b6905fe625/transformed/navigation-compose-2.8.5/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.10.0] /Users/lesha/.gradle/caches/8.9/transforms/a578e5ca2827b85d35d4576ddc611eb5/transformed/activity-1.10.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /Users/lesha/.gradle/caches/8.9/transforms/0b99bb463a8d01f3c53623a0f11aca9a/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/lesha/.gradle/caches/8.9/transforms/20094572a1826441f5a0f895a65950cb/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/lesha/.gradle/caches/8.9/transforms/123d76c260a49dfdcfd475ba9f66fcb9/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.animation:animation-core-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/654cfc99110bb253b9bb5c81da9085db/transformed/animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/70a08a95af0460206ead8fe8650b2ab7/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/aa7bfc5799784c51768f421754d903be/transformed/animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/b2bfa11f63306d6ff3ddabb74bd9fb04/transformed/foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/04c622fdcfe8c0824e9cf1b0bfa3e7e9/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/191011e2d464356dbcc23605770c6cbd/transformed/ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/fd2ff942bfccd922603cffdfbf98b2c8/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/8e6e59c679afcae90e5dd2de08f78337/transformed/ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/33162bd361475168f55a1dab923b47ff/transformed/ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/5aa7185a37701ccecb1d53df7033a9a1/transformed/ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-text-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/df3d8e4ebe61eaefa147c6102824ee4a/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/lesha/.gradle/caches/8.9/transforms/c6411e28a07ee30e5365a579d7a72671/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/91ebb6f4cd2963d2f83ffae2513f39ad/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/bce8b46ef7329891c6cae691e7430344/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/d8c013490077778ccbe35f5f6bc73bce/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/lesha/.gradle/caches/8.9/transforms/dc80a6a7c1696a5d3a4542d80df85f4e/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/lesha/.gradle/caches/8.9/transforms/ea49d76fb86d7d9103319820f7d9fdb6/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/lesha/.gradle/caches/8.9/transforms/ea311bc3312629240fc7c0f9179384d1/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/lesha/.gradle/caches/8.9/transforms/21a692a3e4c4a51bea2948bd35f9eee0/transformed/core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.13.1] /Users/lesha/.gradle/caches/8.9/transforms/79daa0bd70b8462285be90bd2e5109e7/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/cbdef69867d4afc8ec683991f070fcf7/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/f8845920057b68f6b9ef1eb79ab747ab/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/31069b79db38f940435d6bd0d0dd5a4d/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/2bd9916a983fe2e7810282954d448401/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/40b829d0d531096b17572781b8858af7/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/7532eeed1c8a518b4dd449448be7cdff/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/0e09925320718298a6a066c55ca9e285/transformed/material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/74fd4f3fe9e74522371d9b293c073f94/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/14d33b7983a9836bb4eb5a3c5b7730c4/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.10.0] /Users/lesha/.gradle/caches/8.9/transforms/80f602c9acd8e6b6e5c994321092d6ae/transformed/activity-ktx-1.10.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.10.0] /Users/lesha/.gradle/caches/8.9/transforms/b1b1450b088e8df8bb27842bee8801fb/transformed/activity-compose-1.10.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/lesha/.gradle/caches/8.9/transforms/2cd4f572222b2a6e49cd11f726f1147f/transformed/room-runtime-2.6.1/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/lesha/.gradle/caches/8.9/transforms/7f76048318f3df74e42ae5eca89dd77d/transformed/room-ktx-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.1] /Users/lesha/.gradle/caches/8.9/transforms/c42cc0a38b649eff413061fa85a0f9bb/transformed/datastore-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-android:1.1.1] /Users/lesha/.gradle/caches/8.9/transforms/ebf253a9a0aa6d9e76b8054c78c259e9/transformed/datastore-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.1] /Users/lesha/.gradle/caches/8.9/transforms/a4a62a4c73ad7e368b1c43f6f7902c3f/transformed/datastore-preferences-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/6e8eab17920d900c3d4e85dd65607388/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/18e9efce72f7d1bfeb446ab5df886ab2/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/lesha/.gradle/caches/8.9/transforms/01388f6a811741999f7ffcb6adb34ee2/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/lesha/.gradle/caches/8.9/transforms/31982cdc7aa9d4d21993de9ccccf4872/transformed/sqlite-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/lesha/.gradle/caches/8.9/transforms/33d21b750e12679a1fbe1c06221124e6/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] /Users/lesha/.gradle/caches/8.9/transforms/7e6f4ac4742913030aeb45d6f1b4a30a/transformed/security-crypto-1.1.0-alpha06/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/lesha/.gradle/caches/8.9/transforms/e26065578abe18ce662f5555bddc730a/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/lesha/.gradle/caches/8.9/transforms/c466bf75ffd018408c54badcbe37ecf1/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/lesha/.gradle/caches/8.9/transforms/18387f5cbbad8d13f200123727a5fa37/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/lesha/.gradle/caches/8.9/transforms/ebc04f05c34a21365384c3b5f48ca914/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/lesha/.gradle/caches/8.9/transforms/90786f57c58b7385fd224cc636b5611e/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:1:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:2:5-67
+	android:name
+		ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:2:22-64
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:3:5-77
+	android:name
+		ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:3:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:4:5-77
+	android:name
+		ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:4:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_DATA_SYNC
+ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:5:5-87
+	android:name
+		ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:5:22-84
+application
+ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:6:5-18:19
+INJECTED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:6:5-18:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/lesha/.gradle/caches/8.9/transforms/c6411e28a07ee30e5365a579d7a72671/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/lesha/.gradle/caches/8.9/transforms/c6411e28a07ee30e5365a579d7a72671/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/91ebb6f4cd2963d2f83ffae2513f39ad/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/91ebb6f4cd2963d2f83ffae2513f39ad/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] /Users/lesha/.gradle/caches/8.9/transforms/79daa0bd70b8462285be90bd2e5109e7/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /Users/lesha/.gradle/caches/8.9/transforms/79daa0bd70b8462285be90bd2e5109e7/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/lesha/.gradle/caches/8.9/transforms/2cd4f572222b2a6e49cd11f726f1147f/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/lesha/.gradle/caches/8.9/transforms/2cd4f572222b2a6e49cd11f726f1147f/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/lesha/.gradle/caches/8.9/transforms/c466bf75ffd018408c54badcbe37ecf1/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/lesha/.gradle/caches/8.9/transforms/c466bf75ffd018408c54badcbe37ecf1/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/lesha/.gradle/caches/8.9/transforms/ebc04f05c34a21365384c3b5f48ca914/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/lesha/.gradle/caches/8.9/transforms/ebc04f05c34a21365384c3b5f48ca914/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /Users/lesha/.gradle/caches/8.9/transforms/79daa0bd70b8462285be90bd2e5109e7/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:label
+		ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:8:9-41
+	android:icon
+		ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:9:9-55
+	android:theme
+		ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:7:9-40
+	android:usesCleartextTraffic
+		ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:10:9-45
+service#ru.algocode.tracker.MonitoringForegroundService
+ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:11:9-14:56
+	android:exported
+		ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:13:13-37
+	android:foregroundServiceType
+		ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:14:13-53
+	android:name
+		ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:12:13-56
+activity#ru.algocode.tracker.MainActivity
+ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:15:9-17:20
+	android:exported
+		ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:15:48-71
+	android:name
+		ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:15:19-47
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:16:13-154
+action#android.intent.action.MAIN
+ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:16:28-79
+	android:name
+		ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:16:36-77
+category#android.intent.category.LAUNCHER
+ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:16:79-138
+	android:name
+		ADDED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:16:89-136
+uses-sdk
+INJECTED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml
+INJECTED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml
+MERGED from [androidx.navigation:navigation-common:2.8.5] /Users/lesha/.gradle/caches/8.9/transforms/1cccbf6045c04363932a81baab8743fe/transformed/navigation-common-2.8.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.5] /Users/lesha/.gradle/caches/8.9/transforms/1cccbf6045c04363932a81baab8743fe/transformed/navigation-common-2.8.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.5] /Users/lesha/.gradle/caches/8.9/transforms/b3082434a061846650108bae4e72c6c6/transformed/navigation-runtime-2.8.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.5] /Users/lesha/.gradle/caches/8.9/transforms/b3082434a061846650108bae4e72c6c6/transformed/navigation-runtime-2.8.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.5] /Users/lesha/.gradle/caches/8.9/transforms/657262491fcf67fb5691ded69c978916/transformed/navigation-common-ktx-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.5] /Users/lesha/.gradle/caches/8.9/transforms/657262491fcf67fb5691ded69c978916/transformed/navigation-common-ktx-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.5] /Users/lesha/.gradle/caches/8.9/transforms/ac2f73a3d70f57351223f41ee5d9d908/transformed/navigation-runtime-ktx-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.5] /Users/lesha/.gradle/caches/8.9/transforms/ac2f73a3d70f57351223f41ee5d9d908/transformed/navigation-runtime-ktx-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.5] /Users/lesha/.gradle/caches/8.9/transforms/23c21f7a8470d45a339e15b6905fe625/transformed/navigation-compose-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.5] /Users/lesha/.gradle/caches/8.9/transforms/23c21f7a8470d45a339e15b6905fe625/transformed/navigation-compose-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.10.0] /Users/lesha/.gradle/caches/8.9/transforms/a578e5ca2827b85d35d4576ddc611eb5/transformed/activity-1.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.10.0] /Users/lesha/.gradle/caches/8.9/transforms/a578e5ca2827b85d35d4576ddc611eb5/transformed/activity-1.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /Users/lesha/.gradle/caches/8.9/transforms/0b99bb463a8d01f3c53623a0f11aca9a/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /Users/lesha/.gradle/caches/8.9/transforms/0b99bb463a8d01f3c53623a0f11aca9a/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/lesha/.gradle/caches/8.9/transforms/20094572a1826441f5a0f895a65950cb/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/lesha/.gradle/caches/8.9/transforms/20094572a1826441f5a0f895a65950cb/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/lesha/.gradle/caches/8.9/transforms/123d76c260a49dfdcfd475ba9f66fcb9/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/lesha/.gradle/caches/8.9/transforms/123d76c260a49dfdcfd475ba9f66fcb9/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/654cfc99110bb253b9bb5c81da9085db/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/654cfc99110bb253b9bb5c81da9085db/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/70a08a95af0460206ead8fe8650b2ab7/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/70a08a95af0460206ead8fe8650b2ab7/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/aa7bfc5799784c51768f421754d903be/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/aa7bfc5799784c51768f421754d903be/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/b2bfa11f63306d6ff3ddabb74bd9fb04/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/b2bfa11f63306d6ff3ddabb74bd9fb04/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/04c622fdcfe8c0824e9cf1b0bfa3e7e9/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/04c622fdcfe8c0824e9cf1b0bfa3e7e9/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/191011e2d464356dbcc23605770c6cbd/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/191011e2d464356dbcc23605770c6cbd/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/fd2ff942bfccd922603cffdfbf98b2c8/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/fd2ff942bfccd922603cffdfbf98b2c8/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/8e6e59c679afcae90e5dd2de08f78337/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/8e6e59c679afcae90e5dd2de08f78337/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/33162bd361475168f55a1dab923b47ff/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/33162bd361475168f55a1dab923b47ff/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/5aa7185a37701ccecb1d53df7033a9a1/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/5aa7185a37701ccecb1d53df7033a9a1/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/df3d8e4ebe61eaefa147c6102824ee4a/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/df3d8e4ebe61eaefa147c6102824ee4a/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/lesha/.gradle/caches/8.9/transforms/c6411e28a07ee30e5365a579d7a72671/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/lesha/.gradle/caches/8.9/transforms/c6411e28a07ee30e5365a579d7a72671/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/91ebb6f4cd2963d2f83ffae2513f39ad/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/91ebb6f4cd2963d2f83ffae2513f39ad/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/bce8b46ef7329891c6cae691e7430344/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/bce8b46ef7329891c6cae691e7430344/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/d8c013490077778ccbe35f5f6bc73bce/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/d8c013490077778ccbe35f5f6bc73bce/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/lesha/.gradle/caches/8.9/transforms/dc80a6a7c1696a5d3a4542d80df85f4e/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/lesha/.gradle/caches/8.9/transforms/dc80a6a7c1696a5d3a4542d80df85f4e/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/lesha/.gradle/caches/8.9/transforms/ea49d76fb86d7d9103319820f7d9fdb6/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/lesha/.gradle/caches/8.9/transforms/ea49d76fb86d7d9103319820f7d9fdb6/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/lesha/.gradle/caches/8.9/transforms/ea311bc3312629240fc7c0f9179384d1/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/lesha/.gradle/caches/8.9/transforms/ea311bc3312629240fc7c0f9179384d1/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/lesha/.gradle/caches/8.9/transforms/21a692a3e4c4a51bea2948bd35f9eee0/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/lesha/.gradle/caches/8.9/transforms/21a692a3e4c4a51bea2948bd35f9eee0/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/lesha/.gradle/caches/8.9/transforms/79daa0bd70b8462285be90bd2e5109e7/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/lesha/.gradle/caches/8.9/transforms/79daa0bd70b8462285be90bd2e5109e7/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/cbdef69867d4afc8ec683991f070fcf7/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/cbdef69867d4afc8ec683991f070fcf7/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/f8845920057b68f6b9ef1eb79ab747ab/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/f8845920057b68f6b9ef1eb79ab747ab/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/31069b79db38f940435d6bd0d0dd5a4d/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/31069b79db38f940435d6bd0d0dd5a4d/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/2bd9916a983fe2e7810282954d448401/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/2bd9916a983fe2e7810282954d448401/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/40b829d0d531096b17572781b8858af7/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/40b829d0d531096b17572781b8858af7/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/7532eeed1c8a518b4dd449448be7cdff/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/7532eeed1c8a518b4dd449448be7cdff/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/0e09925320718298a6a066c55ca9e285/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/0e09925320718298a6a066c55ca9e285/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/74fd4f3fe9e74522371d9b293c073f94/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/74fd4f3fe9e74522371d9b293c073f94/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/14d33b7983a9836bb4eb5a3c5b7730c4/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/14d33b7983a9836bb4eb5a3c5b7730c4/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.0] /Users/lesha/.gradle/caches/8.9/transforms/80f602c9acd8e6b6e5c994321092d6ae/transformed/activity-ktx-1.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.0] /Users/lesha/.gradle/caches/8.9/transforms/80f602c9acd8e6b6e5c994321092d6ae/transformed/activity-ktx-1.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.0] /Users/lesha/.gradle/caches/8.9/transforms/b1b1450b088e8df8bb27842bee8801fb/transformed/activity-compose-1.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.0] /Users/lesha/.gradle/caches/8.9/transforms/b1b1450b088e8df8bb27842bee8801fb/transformed/activity-compose-1.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/lesha/.gradle/caches/8.9/transforms/2cd4f572222b2a6e49cd11f726f1147f/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/lesha/.gradle/caches/8.9/transforms/2cd4f572222b2a6e49cd11f726f1147f/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/lesha/.gradle/caches/8.9/transforms/7f76048318f3df74e42ae5eca89dd77d/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/lesha/.gradle/caches/8.9/transforms/7f76048318f3df74e42ae5eca89dd77d/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.1] /Users/lesha/.gradle/caches/8.9/transforms/c42cc0a38b649eff413061fa85a0f9bb/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.1] /Users/lesha/.gradle/caches/8.9/transforms/c42cc0a38b649eff413061fa85a0f9bb/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.1] /Users/lesha/.gradle/caches/8.9/transforms/ebf253a9a0aa6d9e76b8054c78c259e9/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.1] /Users/lesha/.gradle/caches/8.9/transforms/ebf253a9a0aa6d9e76b8054c78c259e9/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.1] /Users/lesha/.gradle/caches/8.9/transforms/a4a62a4c73ad7e368b1c43f6f7902c3f/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.1] /Users/lesha/.gradle/caches/8.9/transforms/a4a62a4c73ad7e368b1c43f6f7902c3f/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/6e8eab17920d900c3d4e85dd65607388/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/6e8eab17920d900c3d4e85dd65607388/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/18e9efce72f7d1bfeb446ab5df886ab2/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.6] /Users/lesha/.gradle/caches/8.9/transforms/18e9efce72f7d1bfeb446ab5df886ab2/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/lesha/.gradle/caches/8.9/transforms/01388f6a811741999f7ffcb6adb34ee2/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/lesha/.gradle/caches/8.9/transforms/01388f6a811741999f7ffcb6adb34ee2/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/lesha/.gradle/caches/8.9/transforms/31982cdc7aa9d4d21993de9ccccf4872/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/lesha/.gradle/caches/8.9/transforms/31982cdc7aa9d4d21993de9ccccf4872/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/lesha/.gradle/caches/8.9/transforms/33d21b750e12679a1fbe1c06221124e6/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/lesha/.gradle/caches/8.9/transforms/33d21b750e12679a1fbe1c06221124e6/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] /Users/lesha/.gradle/caches/8.9/transforms/7e6f4ac4742913030aeb45d6f1b4a30a/transformed/security-crypto-1.1.0-alpha06/AndroidManifest.xml:20:5-44
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] /Users/lesha/.gradle/caches/8.9/transforms/7e6f4ac4742913030aeb45d6f1b4a30a/transformed/security-crypto-1.1.0-alpha06/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/lesha/.gradle/caches/8.9/transforms/e26065578abe18ce662f5555bddc730a/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/lesha/.gradle/caches/8.9/transforms/e26065578abe18ce662f5555bddc730a/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/lesha/.gradle/caches/8.9/transforms/c466bf75ffd018408c54badcbe37ecf1/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/lesha/.gradle/caches/8.9/transforms/c466bf75ffd018408c54badcbe37ecf1/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/lesha/.gradle/caches/8.9/transforms/18387f5cbbad8d13f200123727a5fa37/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/lesha/.gradle/caches/8.9/transforms/18387f5cbbad8d13f200123727a5fa37/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/lesha/.gradle/caches/8.9/transforms/ebc04f05c34a21365384c3b5f48ca914/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/lesha/.gradle/caches/8.9/transforms/ebc04f05c34a21365384c3b5f48ca914/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/lesha/.gradle/caches/8.9/transforms/90786f57c58b7385fd224cc636b5611e/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/lesha/.gradle/caches/8.9/transforms/90786f57c58b7385fd224cc636b5611e/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/lesha/.gradle/caches/8.9/transforms/c6411e28a07ee30e5365a579d7a72671/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/91ebb6f4cd2963d2f83ffae2513f39ad/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/91ebb6f4cd2963d2f83ffae2513f39ad/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/lesha/.gradle/caches/8.9/transforms/c466bf75ffd018408c54badcbe37ecf1/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/lesha/.gradle/caches/8.9/transforms/c466bf75ffd018408c54badcbe37ecf1/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/lesha/.gradle/caches/8.9/transforms/c6411e28a07ee30e5365a579d7a72671/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/lesha/.gradle/caches/8.9/transforms/c6411e28a07ee30e5365a579d7a72671/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/lesha/.gradle/caches/8.9/transforms/c6411e28a07ee30e5365a579d7a72671/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/lesha/.gradle/caches/8.9/transforms/c6411e28a07ee30e5365a579d7a72671/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/lesha/.gradle/caches/8.9/transforms/c6411e28a07ee30e5365a579d7a72671/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/lesha/.gradle/caches/8.9/transforms/c6411e28a07ee30e5365a579d7a72671/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/lesha/.gradle/caches/8.9/transforms/c6411e28a07ee30e5365a579d7a72671/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/91ebb6f4cd2963d2f83ffae2513f39ad/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/91ebb6f4cd2963d2f83ffae2513f39ad/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/91ebb6f4cd2963d2f83ffae2513f39ad/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/lesha/.gradle/caches/8.9/transforms/79daa0bd70b8462285be90bd2e5109e7/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/lesha/.gradle/caches/8.9/transforms/79daa0bd70b8462285be90bd2e5109e7/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/lesha/.gradle/caches/8.9/transforms/79daa0bd70b8462285be90bd2e5109e7/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#ru.algocode.tracker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/lesha/.gradle/caches/8.9/transforms/79daa0bd70b8462285be90bd2e5109e7/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/lesha/.gradle/caches/8.9/transforms/79daa0bd70b8462285be90bd2e5109e7/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/lesha/.gradle/caches/8.9/transforms/79daa0bd70b8462285be90bd2e5109e7/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/lesha/.gradle/caches/8.9/transforms/79daa0bd70b8462285be90bd2e5109e7/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/lesha/.gradle/caches/8.9/transforms/79daa0bd70b8462285be90bd2e5109e7/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#ru.algocode.tracker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/lesha/.gradle/caches/8.9/transforms/79daa0bd70b8462285be90bd2e5109e7/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/lesha/.gradle/caches/8.9/transforms/79daa0bd70b8462285be90bd2e5109e7/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] /Users/lesha/.gradle/caches/8.9/transforms/2cd4f572222b2a6e49cd11f726f1147f/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/lesha/.gradle/caches/8.9/transforms/2cd4f572222b2a6e49cd11f726f1147f/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/lesha/.gradle/caches/8.9/transforms/2cd4f572222b2a6e49cd11f726f1147f/transformed/room-runtime-2.6.1/AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/lesha/.gradle/caches/8.9/transforms/2cd4f572222b2a6e49cd11f726f1147f/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/lesha/.gradle/caches/8.9/transforms/2cd4f572222b2a6e49cd11f726f1147f/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92

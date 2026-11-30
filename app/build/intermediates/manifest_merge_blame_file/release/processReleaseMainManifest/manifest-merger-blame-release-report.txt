@@ -1,0 +1,151 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="ru.algocode.tracker"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:2:5-67
+11-->/Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:2:22-64
+12    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+12-->/Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:3:5-77
+12-->/Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:3:22-74
+13    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+13-->/Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:4:5-77
+13-->/Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:4:22-74
+14    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+14-->/Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:5:5-87
+14-->/Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:5:22-84
+15
+16    <permission
+16-->[androidx.core:core:1.13.1] /Users/lesha/.gradle/caches/8.9/transforms/79daa0bd70b8462285be90bd2e5109e7/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+17        android:name="ru.algocode.tracker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+17-->[androidx.core:core:1.13.1] /Users/lesha/.gradle/caches/8.9/transforms/79daa0bd70b8462285be90bd2e5109e7/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+18        android:protectionLevel="signature" />
+18-->[androidx.core:core:1.13.1] /Users/lesha/.gradle/caches/8.9/transforms/79daa0bd70b8462285be90bd2e5109e7/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+19
+20    <uses-permission android:name="ru.algocode.tracker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+20-->[androidx.core:core:1.13.1] /Users/lesha/.gradle/caches/8.9/transforms/79daa0bd70b8462285be90bd2e5109e7/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+20-->[androidx.core:core:1.13.1] /Users/lesha/.gradle/caches/8.9/transforms/79daa0bd70b8462285be90bd2e5109e7/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+21
+22    <application
+22-->/Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:6:5-18:19
+23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+23-->[androidx.core:core:1.13.1] /Users/lesha/.gradle/caches/8.9/transforms/79daa0bd70b8462285be90bd2e5109e7/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+24        android:extractNativeLibs="false"
+25        android:icon="@drawable/ic_launcher_playstore"
+25-->/Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:9:9-55
+26        android:label="Algocode Tracker"
+26-->/Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:8:9-41
+27        android:theme="@style/AppTheme"
+27-->/Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:7:9-40
+28        android:usesCleartextTraffic="false" >
+28-->/Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:10:9-45
+29        <service
+29-->/Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:11:9-14:56
+30            android:name="ru.algocode.tracker.MonitoringForegroundService"
+30-->/Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:12:13-56
+31            android:exported="false"
+31-->/Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:13:13-37
+32            android:foregroundServiceType="dataSync" />
+32-->/Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:14:13-53
+33
+34        <activity
+34-->/Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:15:9-17:20
+35            android:name="ru.algocode.tracker.MainActivity"
+35-->/Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:15:19-47
+36            android:exported="true" >
+36-->/Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:15:48-71
+37            <intent-filter>
+37-->/Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:16:13-154
+38                <action android:name="android.intent.action.MAIN" />
+38-->/Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:16:28-79
+38-->/Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:16:36-77
+39
+40                <category android:name="android.intent.category.LAUNCHER" />
+40-->/Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:16:79-138
+40-->/Users/lesha/algocode-tracker/app/src/main/AndroidManifest.xml:16:89-136
+41            </intent-filter>
+42        </activity>
+43
+44        <provider
+44-->[androidx.emoji2:emoji2:1.3.0] /Users/lesha/.gradle/caches/8.9/transforms/c6411e28a07ee30e5365a579d7a72671/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+45            android:name="androidx.startup.InitializationProvider"
+45-->[androidx.emoji2:emoji2:1.3.0] /Users/lesha/.gradle/caches/8.9/transforms/c6411e28a07ee30e5365a579d7a72671/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+46            android:authorities="ru.algocode.tracker.androidx-startup"
+46-->[androidx.emoji2:emoji2:1.3.0] /Users/lesha/.gradle/caches/8.9/transforms/c6411e28a07ee30e5365a579d7a72671/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+47            android:exported="false" >
+47-->[androidx.emoji2:emoji2:1.3.0] /Users/lesha/.gradle/caches/8.9/transforms/c6411e28a07ee30e5365a579d7a72671/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+48            <meta-data
+48-->[androidx.emoji2:emoji2:1.3.0] /Users/lesha/.gradle/caches/8.9/transforms/c6411e28a07ee30e5365a579d7a72671/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+49                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+49-->[androidx.emoji2:emoji2:1.3.0] /Users/lesha/.gradle/caches/8.9/transforms/c6411e28a07ee30e5365a579d7a72671/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+50                android:value="androidx.startup" />
+50-->[androidx.emoji2:emoji2:1.3.0] /Users/lesha/.gradle/caches/8.9/transforms/c6411e28a07ee30e5365a579d7a72671/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+51            <meta-data
+51-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/91ebb6f4cd2963d2f83ffae2513f39ad/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+52                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+52-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/91ebb6f4cd2963d2f83ffae2513f39ad/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+53                android:value="androidx.startup" />
+53-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/lesha/.gradle/caches/8.9/transforms/91ebb6f4cd2963d2f83ffae2513f39ad/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+54            <meta-data
+54-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+55                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+55-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+56                android:value="androidx.startup" />
+56-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+57        </provider>
+58
+59        <service
+59-->[androidx.room:room-runtime:2.6.1] /Users/lesha/.gradle/caches/8.9/transforms/2cd4f572222b2a6e49cd11f726f1147f/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+60            android:name="androidx.room.MultiInstanceInvalidationService"
+60-->[androidx.room:room-runtime:2.6.1] /Users/lesha/.gradle/caches/8.9/transforms/2cd4f572222b2a6e49cd11f726f1147f/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+61            android:directBootAware="true"
+61-->[androidx.room:room-runtime:2.6.1] /Users/lesha/.gradle/caches/8.9/transforms/2cd4f572222b2a6e49cd11f726f1147f/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+62            android:exported="false" />
+62-->[androidx.room:room-runtime:2.6.1] /Users/lesha/.gradle/caches/8.9/transforms/2cd4f572222b2a6e49cd11f726f1147f/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+63
+64        <receiver
+64-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+65            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+65-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+66            android:directBootAware="false"
+66-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+67            android:enabled="true"
+67-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+68            android:exported="true"
+68-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+69            android:permission="android.permission.DUMP" >
+69-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+70            <intent-filter>
+70-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+71                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+71-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+71-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+72            </intent-filter>
+73            <intent-filter>
+73-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+74                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+74-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+74-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+75            </intent-filter>
+76            <intent-filter>
+76-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+77                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+77-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+77-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+78            </intent-filter>
+79            <intent-filter>
+79-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+80                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+80-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+80-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/lesha/.gradle/caches/8.9/transforms/0693d757b38201f86f149c4aaadfe498/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+81            </intent-filter>
+82        </receiver>
+83    </application>
+84
+85</manifest>

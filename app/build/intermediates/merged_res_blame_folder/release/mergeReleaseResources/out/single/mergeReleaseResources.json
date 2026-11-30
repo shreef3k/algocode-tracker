@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-release-57:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-main-58:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-release-57:/drawable_ic_launcher_background.xml.flat",
+        "source": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-main-58:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-release-57:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-main-58:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-release-57:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-main-58:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-release-57:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-main-58:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-release-57:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-main-58:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-release-57:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-main-58:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-release-57:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-main-58:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-release-57:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-main-58:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-release-57:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-main-58:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-release-57:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-main-58:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-release-57:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-main-58:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-release-57:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-main-58:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-release-57:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-main-58:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-release-57:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-main-58:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-release-57:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-main-58:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "ru.algocode.tracker.app-release-57:/drawable_ic_launcher_playstore.png.flat",
+        "source": "ru.algocode.tracker.app-main-58:/drawable/ic_launcher_playstore.png"
+    },
+    {
+        "merged": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-release-57:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-main-58:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-release-57:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/lesha/.gradle/daemon/8.9/ru.algocode.tracker.app-main-58:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    }
+]

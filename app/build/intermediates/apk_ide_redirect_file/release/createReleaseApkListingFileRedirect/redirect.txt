@@ -1,0 +1,2 @@
+#- File Locator -
+listingFile=../../../../../../../algotracker-releases/release/output-metadata.json
